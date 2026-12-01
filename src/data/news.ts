@@ -8,6 +8,13 @@ export interface News {
 }
 
 export const newsData: News[] = [
+    {
+    date: "12/26",
+    title: "",
+    description: "I will be joining Hudson River Trading (HRT) AI Labs as an intern this winter in NYC!",
+    showOnHomepage: true,
+    categories: ["milestone"]
+  },
   {
     date: "11/26",
     title: "",
